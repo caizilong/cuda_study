@@ -1,0 +1,8 @@
+add_executable(sgemm_global_memory sgemm_global_memory.cu)
+target_link_libraries(sgemm_global_memory PRIVATE CUDA::cudart)
+
+add_executable(sgemm_shared_memory sgemm_shared_memory.cu)
+target_link_libraries(sgemm_shared_memory PRIVATE CUDA::cudart)
+
+add_executable(sgemm_shared_memory_thread sgemm_shared_memory_thread.cu)
+target_link_libraries(sgemm_shared_memory_thread PRIVATE CUDA::cudart)
